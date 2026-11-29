@@ -8,7 +8,8 @@ export function bars(canvas, items, opts = {}) {
   const width = rect.width;
   const height = rect.height;
 
-  const padding = {top: 30, right: 10, bottom: 40, left: 50};
+  const titleHeight = opts.title ? 28 : 0;
+  const padding = {top: 30 + titleHeight, right: 10, bottom: 40, left: 50};
   const chartW = width - padding.left - padding.right;
   const chartH = height - padding.top - padding.bottom;
 

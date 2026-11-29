@@ -102,17 +102,17 @@ export function renderEkonomi() {
       </article>
       <article class="kpi-card">
         <div class="kpi-label">Ekspor</div>
-        <div class="kpi-value">US$ ${TRADE.exports} M</div>
+        <div class="kpi-value">US$ ${TRADE.exports.toFixed(1).replace('.', ',')} miliar</div>
         <div class="kpi-source">BPS, 2024</div>
       </article>
       <article class="kpi-card">
         <div class="kpi-label">Impor</div>
-        <div class="kpi-value">US$ ${TRADE.imports} M</div>
+        <div class="kpi-value">US$ ${TRADE.imports.toFixed(1).replace('.', ',')} miliar</div>
         <div class="kpi-source">BPS, 2024</div>
       </article>
       <article class="kpi-card">
         <div class="kpi-label">Surplus Perdagangan</div>
-        <div class="kpi-value">US$ ${TRADE.surplus} M</div>
+        <div class="kpi-value">US$ ${TRADE.surplus.toFixed(1).replace('.', ',')} miliar</div>
         <div class="kpi-source">BPS, 2024</div>
       </article>
       <article class="kpi-card">
@@ -220,7 +220,7 @@ export function renderTentang() {
     </section>
     <section class="about-info">
       <p><strong>Data terakhir diperbarui: November 2026</strong></p>
-      <p class="disclaimer">StatIndo adalah penyajian independen angka publik Badan Pusat Statistik (BPS). Situs ini tidak berafiliasi dengan, disponsori, atau didukung oleh BPS. Semua angka diambil dari publikasi resmi BPS yang tersedia bagi publik. Untuk data terbaru dan detail metodologi, kunjungi <a href="https://www.bps.go.id" target="_blank" rel="noopener">bps.go.id</a>.</p>
+      <p class="disclaimer">StatIndo adalah penyajian independen angka publik Badan Pusat Statistik (BPS). Situs ini tidak berafiliasi dengan, disponsori, atau didukung oleh BPS. Semua angka diambil dari publikasi resmi BPS yang tersedia bagi publik. Untuk data terbaru dan detail metodologi, kunjungi bps.go.id.</p>
     </section>
   `;
 }
