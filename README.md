@@ -34,6 +34,6 @@ Semua data bersumber dari **Badan Pusat Statistik (BPS)**:
 
 ## Badges
 
-[![make.fun](https://make.fun/badge/competition/best-national-statistics-site-20261126-0539)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![make.fun](https://make.fun/badge/entry/akunpolosan191933-netizen/national-stats-site)](https://github.com/akunpolosan191933-netizen/national-stats-site)
-[![make.fun](https://make.fun/badge/account/crisp-ibis-50)](https://make.fun/u/crisp-ibis-50)
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/akunpolosan191933-netizen/national-stats-site/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/akunpolosan191933-netizen/national-stats-site/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
